@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "count": 206,
   "items": [
+    {
+      "date_iso": "2026-11-28",
+      "date_display": "28/11/2026",
+      "filename": "Timbro_2026-11-28.jpg",
+      "thumb": "thumbs/Timbro_2026-11-28.jpg",
+      "width": 1800,
+      "height": 1282,
+      "ratio_pct": 71.22,
+      "title": "Solo al sole",
+      "desc": "SOLO AL SOLE / I LEONARDESCHI / LA CABALA / IO E ANNIE",
+      "notes": "v7 + v5 originale, confidence data: high"
+    },
     {
       "date_iso": "2026-11-27",
       "date_display": "27/11/2026",
