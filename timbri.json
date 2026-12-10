@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-10",
   "count": 206,
   "items": [
+    {
+      "date_iso": "2026-12-10",
+      "date_display": "10/12/2026",
+      "filename": "Timbro_2026-12-10.jpg",
+      "thumb": "thumbs/Timbro_2026-12-10.jpg",
+      "width": 1800,
+      "height": 1343,
+      "ratio_pct": 74.61,
+      "title": "Paella — Cch — Mi rapo — Rino — Mappa astrale",
+      "desc": "PAELLA / CCH / MI RAPO / RINO / MAPPA ASTRALE",
+      "notes": "v7 + v5 originale, confidence data: high"
+    },
+    {
+      "date_iso": "2026-12-09",
+      "date_display": "9/12/2026",
+      "filename": "Timbro_2026-12-09.jpg",
+      "thumb": "thumbs/Timbro_2026-12-09.jpg",
+      "width": 1800,
+      "height": 1245,
+      "ratio_pct": 69.17,
+      "title": "Inghippi freddi e costosi",
+      "desc": "INGHIPPI / FREDDI E COSTOSI",
+      "notes": "v7 + v5 originale, confidence data: high"
+    },
+    {
+      "date_iso": "2026-12-08",
+      "date_display": "8/12/2026",
+      "filename": "Timbro_2026-12-08.jpg",
+      "thumb": "thumbs/Timbro_2026-12-08.jpg",
+      "width": 1800,
+      "height": 1270,
+      "ratio_pct": 70.56,
+      "title": "Strafalcio la mia esistenza",
+      "desc": "STRAFALCIO / LA MIA ESISTENZA",
+      "notes": "v7 + v5 originale, confidence data: high"
+    },
     {
       "date_iso": "2026-12-07",
       "date_display": "7/12/2026",
